@@ -18,6 +18,7 @@ minimum_release_age_excludes = ["github:woodleighschool/stemma"]
 
 [monorepo]
 config_roots = ["plugins/*"]
+lockfile = false
 
 [tasks.schema]
 description = "Generate the editor schema with the pinned Stemma CLI"
