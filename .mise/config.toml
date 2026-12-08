@@ -7,7 +7,7 @@ _.file = ["{{config_root}}/.env"]
 "github:woodleighschool/stemma" = "v0.12.4"
 lefthook = "2.3.1"
 jactionlint = "v2.7.1"
-"github:github/gh-aw" = { version = "v1.2.2", bin = "gh-aw" }
+"github:github/gh-aw" = { version = "v1.4.8", bin = "gh-aw" }
 oxfmt = "0.75.0"
 
 [settings]
