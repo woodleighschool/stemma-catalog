@@ -1,3 +1,4 @@
+min_version = "2026.12.0"
 monorepo_root = true
 
 [env]
@@ -8,7 +9,7 @@ _.file = ["{{config_root}}/.env"]
 lefthook = "2.3.2"
 jactionlint = "v2.7.1"
 "github:github/gh-aw" = { version = "v1.4.8", bin = "gh-aw" }
-oxfmt = "0.75.0"
+"github:oxc-project/oxc" = { version = "0.75.0", version_prefix = "oxfmt_v", matching_regex = "^oxfmt-", rename_exe = "oxfmt" }
 
 [settings]
 experimental = true
@@ -18,7 +19,7 @@ minimum_release_age_excludes = ["github:woodleighschool/stemma"]
 
 [monorepo]
 config_roots = ["plugins/*"]
-lockfile = false
+lockfile = true
 
 [tasks.schema]
 description = "Generate the editor schema with the pinned Stemma CLI"

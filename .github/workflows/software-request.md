@@ -60,10 +60,10 @@ steps:
     with:
       cache: false
       experimental: true
-      install_args: --locked oxfmt
+      install_args: --locked github:oxc-project/oxc
   - name: Resolve Stemma version
     run: |
-      stemma_version=$(mise config get --file .mise/config.toml tools.github:woodleighschool/stemma)
+      stemma_version=$(mise config get --file .mise.toml tools.github:woodleighschool/stemma)
       echo "STEMMA_VERSION=${stemma_version#v}" >> "$GITHUB_ENV"
   # The stemma MCP server reads this copy of main's stemma.yaml. The agent
   # finds no Stemma or online mise of its own.
