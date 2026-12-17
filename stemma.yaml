@@ -11,7 +11,7 @@ spec:
     downloads:
       image: ghcr.io/woodleighschool/stemma-catalog/downloads:0.3.21@sha256:7fb48d0f178f0cb9ddb420f1a0e4659cad4f2c589dc699ebae3951c4def6a721
     fleetd:
-      image: ghcr.io/woodleighschool/stemma-catalog/fleetd:0.3.20@sha256:69a139ba5b5edfe0100bb99f157262941421a16d48f6640a2f85d921e9a6f38d
+      image: ghcr.io/woodleighschool/stemma-catalog/fleetd:0.3.21@sha256:68e00df2c552f2ca8b67e7e7cc6fdfcd3c2c76a0b17c529bde1fe9c7b873ad56
     woodstar:
       image: ghcr.io/woodleighschool/woodstar/stemma:2.0.4@sha256:d1a3f920d9e810ef7b892d39108fa2ecfbf20c587affe27ff5a3b49d28f7d6c4
   components:
