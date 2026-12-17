@@ -5,10 +5,10 @@
       "version": "v1.4.8",
       "sha": "77d9990c6365a3aec005be071518ac236abafce5"
     },
-    "jdx/mise-action@v5.6.0": {
+    "jdx/mise-action@v5.6.1": {
       "repo": "jdx/mise-action",
-      "version": "v5.6.0",
-      "sha": "138657d3802327733c2c415677eb495ff96a46ca"
+      "version": "v5.6.1",
+      "sha": "ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd"
     }
   }
 }

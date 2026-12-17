@@ -56,7 +56,7 @@ permissions:
 
 steps:
   - name: Setup Mise
-    uses: jdx/mise-action@v5.6.0
+    uses: jdx/mise-action@v5.6.1
     with:
       cache: false
       experimental: true
