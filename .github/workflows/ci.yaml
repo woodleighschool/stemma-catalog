@@ -38,7 +38,7 @@ jobs:
       - name: Setup Mise
         uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
         with:
-          install_args: --locked jactionlint github:oxc-project/oxc github:github/gh-aw
+          install_args: --locked arbitre github:oxc-project/oxc github:github/gh-aw
 
       - name: Check formatting
         run: mise run fmt-check
@@ -46,7 +46,7 @@ jobs:
       - name: Lint workflows
         env:
           GH_TOKEN: ${{ github.token }}
-        run: jactionlint --online --shellcheck= --format github
+        run: arbitre --online --shellcheck= --format github
 
       - name: Compile agentic workflows
         env:

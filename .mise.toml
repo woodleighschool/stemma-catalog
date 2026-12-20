@@ -7,7 +7,7 @@ _.file = ["{{config_root}}/.env"]
 [tools]
 "github:woodleighschool/stemma" = "v0.12.4"
 lefthook = "2.3.3"
-jactionlint = "v2.7.2"
+arbitre = "v3.1.0"
 "github:github/gh-aw" = { version = "v1.4.8", bin = "gh-aw" }
 "github:oxc-project/oxc" = { version = "0.83.0", version_prefix = "oxfmt_v", matching_regex = "^oxfmt-", rename_exe = "oxfmt" }
 
